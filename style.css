@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  background: black;
+  text-align: center;
+}
+
+header {
+  padding: 2rem 0;
+}
+
+.tagline {
+  color: #ccc;
+}
+
+.books {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.book img {
+  width: 200px;
+  height: auto;
+  border: 2px solid white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  color: black;
+  background: gold;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #111;
+}
+
+body.sapphire { background: #0F3C6E; }
+body.silver { background: #C0C0C0; color: black; }
+body.gold { background: #D4AF37; color: black; }
+
+.book-detail img {
+  width: 250px;
+  border: 3px solid white;
+}
